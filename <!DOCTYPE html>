@@ -1,0 +1,25 @@
+<Index.html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LIS 500 code & power</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f9f9f9;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      font-size: 5rem;
+      color: #333333;
+    }
+  </style>
+</head>
+<body>
+  <h1>LIS 500</h1>
+</body>
+</html>
